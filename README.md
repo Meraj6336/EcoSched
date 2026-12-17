@@ -7,7 +7,8 @@ EcoSched monitors system resources read-only and runs scheduling/energy experime
 [![Watch the EcoSched demo](demo/poster.png)](demo/EcoSched_Demo.mp4)
 
 **Demo video (4:23, 1280×840):** [demo/EcoSched_Demo.mp4](demo/EcoSched_Demo.mp4)  
-**Project report:** [PROJECT_REPORT.md](PROJECT_REPORT.md) · [PROJECT_REPORT.html](PROJECT_REPORT.html) (embedded video player) · [PROJECT_REPORT.pdf](PROJECT_REPORT.pdf)
+**Project report:** [PROJECT_REPORT.md](PROJECT_REPORT.md) · [PROJECT_REPORT.html](PROJECT_REPORT.html) (embedded video player) · [PROJECT_REPORT.pdf](PROJECT_REPORT.pdf)  
+**Video narration script:** [VIDEO_SCRIPT.pdf](VIDEO_SCRIPT.pdf) · [VIDEO_SCRIPT.md](VIDEO_SCRIPT.md)
 
 ## Features
 
