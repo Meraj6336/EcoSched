@@ -4,6 +4,11 @@ Energy-aware Windows system monitor and CPU scheduling simulator built with Pyth
 
 EcoSched monitors system resources read-only and runs scheduling/energy experiments in a safe built-in simulator. It never terminates processes or changes Windows priorities.
 
+[![Watch the EcoSched demo](demo/poster.png)](demo/EcoSched_Demo.mp4)
+
+**Demo video (4:23, 1280×840):** [demo/EcoSched_Demo.mp4](demo/EcoSched_Demo.mp4)  
+**Project report:** [PROJECT_REPORT.md](PROJECT_REPORT.md) · [PROJECT_REPORT.html](PROJECT_REPORT.html) (embedded video player) · [PROJECT_REPORT.pdf](PROJECT_REPORT.pdf)
+
 ## Features
 
 - **Live overview** — CPU and RAM utilization, process count, uptime, estimated power, and a live utilization chart.
@@ -19,6 +24,17 @@ EcoSched monitors system resources read-only and runs scheduling/energy experime
 - EcoSched ordering weights estimated power per burst, with a priority bonus and aging so low-priority work is not starved.
 - Weighted energy cost = sum of process power × completion time.
 - System energy adds idle power and a per-context-switch overhead in joules.
+- On the built-in sample workload, EcoSched matches SJF's 14.20 s average wait while cutting weighted energy cost to 2,470 J — 37.8% below FCFS (3,970 J).
+
+## Screenshots
+
+| Overview | Process monitor |
+|---|---|
+| ![Overview](demo/screenshots/01_overview.png) | ![Processes](demo/screenshots/02_processes.png) |
+| **Scheduler comparison** | **Reports** |
+| ![Scheduler comparison](demo/screenshots/04_comparison.png) | ![Reports](demo/screenshots/08_reports_chart.png) |
+| **Energy optimization** | **Settings** |
+| ![Energy recommendations](demo/screenshots/06_energy_recommendations.png) | ![Settings](demo/screenshots/10_settings.png) |
 
 ## Energy model
 

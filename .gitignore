@@ -33,3 +33,7 @@ Thumbs.db
 *.log
 EcoSched-report-*.html
 EcoSched-report-*.csv
+
+# Demo build intermediates
+demo/segments/
+demo/audio/

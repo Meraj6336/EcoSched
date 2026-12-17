@@ -4,6 +4,13 @@ EcoSched v0.5
 EcoSched is a PyQt6 desktop dashboard for read-only Windows performance
 monitoring plus a CPU scheduling simulator and model-based energy analysis.
 
+Project report and demo:
+- GitHub repository: https://github.com/Meraj6336/EcoSched
+- HTML report (embedded video player): PROJECT_REPORT.html
+- Markdown report: PROJECT_REPORT.md
+- PDF report: PROJECT_REPORT.pdf
+- Demo video (4:23): demo\EcoSched_Demo.mp4
+
 Run:
   1. Open Command Prompt in the EcoSched folder.
   2. Activate: venv\Scripts\activate
