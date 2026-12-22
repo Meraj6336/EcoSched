@@ -1,8 +1,7 @@
 # EcoSched: Seeing Performance Through an Energy Lens
 
 **Author:** Meraj · [@Meraj6336](https://github.com/Meraj6336)  
-**Repository:** [github.com/Meraj6336/EcoSched](https://github.com/Meraj6336/EcoSched)  
-**Demo video:** [Watch the narrated walkthrough (4:23)](demo/EcoSched_Demo.mp4) · [HTML report with embedded player](PROJECT_REPORT.html) · [PDF report](PROJECT_REPORT.pdf)  
+**Repository:** [github.com/Meraj6336/EcoSched](https://github.com/Meraj6336/EcoSched)    
 **Stack:** Python 3.13 · PyQt6 · psutil · Matplotlib · JSON · Git/GitHub
 
 > Most performance tools tell you what your computer is doing. EcoSched asks a harder question: **what should it do next — and at what energy cost?**
